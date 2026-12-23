@@ -100,9 +100,9 @@ function renderCalendar() {
 function updatePrice() {
     const nights = startDate && endDate ? (endDate - startDate) / 86400000 : 0;
     document.querySelector('#dates-output').textContent = nights ?
-        `${iso(startDate)} — ${iso(endDate)} (${nights} ноч.)` :
+        `${iso(startDate)} - ${iso(endDate)} (${nights} ноч.)` :
         'Выберите даты в календаре';
-    document.querySelector('#price-output').textContent = nights ? money(price()) : '—';
+    document.querySelector('#price-output').textContent = nights ? money(price()) : '-';
 }
 
 getSites().then(sites => {
@@ -123,7 +123,7 @@ getSites().then(sites => {
 
             document.querySelector('#site-content').innerHTML = `
         <h1 class="page-title">${currentSite.title}</h1>
-        <p class="page-lead">${currentSite.region || ''} · класс неба ${currentSite.bortle || '-'}</p>
+        <p class="page-lead">${currentSite.region || ''} | класс неба ${currentSite.bortle || '-'}</p>
         <div class="detail-grid">
             <section>
                 <div class="gallery">
@@ -141,7 +141,7 @@ getSites().then(sites => {
                     <div class="spec"><small>Цена за ночь</small>${money(currentSite.price || 0)}</div>
                 </div>
                 <h2>Оборудование</h2>
-                <p>${telescopes.length ? telescopes.map(t => `${t.title} — ${money(t.price)} / ночь`).join('<br>') : 'Телескопы не предоставляются.'}</p>
+                <p>${telescopes.length ? telescopes.map(t => `${t.title} - ${money(t.price)} / ночь`).join('<br>') : 'Телескопы не предоставляются.'}</p>
             </section>
             <aside class="panel">
                 <h2>Выберите даты</h2>

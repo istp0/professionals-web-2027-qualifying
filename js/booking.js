@@ -8,7 +8,7 @@ function draw() {
         document.querySelector('#booking-form button').disabled = true;
         return;
     }
-    list.innerHTML = current.map((d, i) => `<div class="booking-row"><div><strong>${d.title}</strong><p>${d.start} — ${d.end}, ${d.guests} гост.</p><small>${d.telescope ? 'Телескоп включён' : 'Без аренды телескопа'}</small></div><div><strong>${money(d.total)}</strong><p><button class="button-outline" data-remove="${i}">Удалить</button></p></div></div>`).join('') + `<h2>Итого: ${money(current.reduce((sum, d) => sum + d.total, 0))}</h2>`;
+    list.innerHTML = current.map((d, i) => `<div class="booking-row"><div><strong>${d.title}</strong><p>${d.start} - ${d.end}, ${d.guests} гост.</p><small>${d.telescope ? 'Телескоп включён' : 'Без аренды телескопа'}</small></div><div><strong>${money(d.total)}</strong><p><button class="button-outline" data-remove="${i}">Удалить</button></p></div></div>`).join('') + `<h2>Итого: ${money(current.reduce((sum, d) => sum + d.total, 0))}</h2>`;
     list.querySelectorAll('[data-remove]').forEach(b => b.onclick = () => {
         const a = read('drafts', []);
         a.splice(+b.dataset.remove, 1);
@@ -42,6 +42,6 @@ document.querySelector('#booking-form').onsubmit = e => {
     }));
     save('bookings', bookings);
     save('drafts', []);
-    document.querySelector('#draft-list').innerHTML = '<div class="notice"><h2>Бронь оформлена!</h2><p>Она появилась в разделе «Мои брони».</p><a href="my-bookings.html">Перейти к броням →</a></div>';
+    document.querySelector('#draft-list').innerHTML = '<div class="notice"><h2>Бронь оформлена.</h2><a href="my-bookings.html">Перейти к броням</a></div>';
     e.target.reset();
 };

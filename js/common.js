@@ -32,7 +32,7 @@ function card(site) {
         <div class="site-card-body">
             <span class="tag">Класс неба ${site.bortle}</span>
             <h3>${site.title}</h3>
-            <p>${site.region} · ${site.altitude} м</p>
+            <p>${site.region} | ${site.altitude} м</p>
             <p>от ${money(site.price)} / ночь</p>
             <div class="actions">
                 <a class="button-outline" href="site.html?id=${site.id}">Подробнее</a>
