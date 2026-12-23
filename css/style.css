@@ -287,3 +287,94 @@ img {
 .footer p {
     margin: 0;
 }
+
+.page-main {
+    padding: 110px 0 60px;
+}
+
+.crumbs {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.page-title {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.page-lead {
+    margin: 0 0 24px;
+    color: #555;
+}
+
+.catalog-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 16px;
+}
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.field input[type="search"],
+.field select {
+    padding: 8px 10px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.filter-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.button-small {
+    padding: 7px 12px;
+    font-size: 13px;
+    border: 0;
+    cursor: pointer;
+}
+
+.button-outline {
+    padding: 7px 12px;
+    background: #fff;
+    border: 1px solid #8b6a36;
+    color: #8b6a36;
+    border-radius: 3px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#count {
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: #555;
+}
