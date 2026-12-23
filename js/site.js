@@ -37,9 +37,9 @@ function renderCalendar() {
     const days = new Date(year, month + 1, 0).getDate();
 
     let html = `<div class="actions">
-        <button type="button" class="button-outline" id="prev-month" ${monthOffset === 0 ? 'disabled' : ''}>←</button>
+        <button type="button" class="button-outline" id="prev-month" ${monthOffset === 0 ? 'disabled' : ''}><</button>
         <strong>${base.toLocaleDateString('ru-RU', { month: 'long', year: 'numeric' })}</strong>
-        <button type="button" class="button-outline" id="next-month" ${monthOffset === 12 ? 'disabled' : ''}>→</button>
+        <button type="button" class="button-outline" id="next-month" ${monthOffset === 12 ? 'disabled' : ''}>></button>
     </div><div class="calendar">`;
 
     ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'].forEach(x => {
