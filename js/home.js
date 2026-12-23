@@ -31,35 +31,6 @@ function getMoonIllumination(date) {
     return (1 - Math.cos(2 * Math.PI * age / 29.530588853)) / 2 * 100;
 }
 
-function showNextNewMoon() {
-    const dateElement = document.querySelector('#moon-date');
-    const lightElement = document.querySelector('#moon-light');
-    const date = new Date();
-    date.setUTCHours(0, 0, 0, 0);
-
-    let bestDate = new Date(date);
-    let bestLight = 100;
-
-    for (let i = 1; i <= 35; i++) {
-        const nextDate = new Date(date);
-        nextDate.setUTCDate(date.getUTCDate() + i);
-        const light = getMoonIllumination(nextDate);
-
-        if (light < bestLight) {
-            bestLight = light;
-            bestDate = nextDate;
-        }
-    }
-
-    dateElement.textContent = bestDate.toLocaleDateString('ru-RU', {
-        day: 'numeric',
-        month: 'long',
-        year: 'numeric',
-        timeZone: 'UTC'
-    });
-    lightElement.textContent = Math.round(bestLight) + '%';
-}
-
 const menuButton = document.querySelector('.menu-button');
 const navigation = document.querySelector('#navigation');
 

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Справочник компонентов — Звёздный приют</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">
+                <img src="media/images/logo-light.svg" alt="">
+            </a>
+            <nav class="navigation" id="navigation">
+                <a href="catalog.html">Площадки</a>
+                <a href="#how">Как это работает</a>
+                <a href="#about">О проекте</a>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html">Войти</a>
+                <a href="registration.html">
+                    <button class="button" type="button">Регистрация</button>
+                </a>
+                <a href="my-bookings.html">Мои брони</a>
+            </div>
+            <button class="menu-button" type="button" aria-expanded="false">Меню</button>
+        </div>
+    </header>
+    <main class="page-main">
+        <div class="container">
+            <h1 class="page-title">Справочник компонентов</h1>
+            <p class="page-lead">Основные элементы, которые используются на страницах сайта.</p>
+            <div class="kit-grid">
+                <section class="panel">
+                    <h2>Кнопки</h2>
+                    <button class="button button-large" type="button">Основная кнопка</button>
+                    <a class="button-outline" href="#">Вторичная</a>
+                </section>
+                <section class="panel">
+                    <h2>Поля формы</h2>
+                    <label class="field">
+                            Пример поля<input placeholder="Введите текст">
+                        </label>
+                </section>
+                <section class="panel">
+                    <h2>Метки</h2>
+                    <span class="tag">Класс неба 2</span> <span class="status">Ожидает подтверждения</span>
+                </section>
+                <section class="panel">
+                    <h2>Карточка площадки</h2>
+                    <p>Изображение, название, регион, класс неба, цена и действия.</p>
+                    <a class="button-outline" href="catalog.html">Открыть каталог</a>
+                </section>
+                <section class="panel">
+                    <h2>Уведомления</h2>
+                    <div class="notice">Операция выполнена успешно.</div>
+                    <div class="notice error">Проверьте введённые данные.</div>
+                </section>
+                <section class="panel">
+                    <h2>Ссылки</h2>
+                    <a href="catalog.html">Каталог</a> | <a href="my-bookings.html">Мои брони</a>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-links">
+                <a href="catalog.html">Площадки</a>
+                <a href="my-bookings.html">Мои брони</a>
+                <a href="login.html">Войти</a>
+            </div>
+            <p>2027 Звёздный приют</p>
+        </div>
+    </footer>
+    <script src="js/common.js" defer></script>
+</body>
+
+</html>
