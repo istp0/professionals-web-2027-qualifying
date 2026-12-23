@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Звёздный приют</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/home.js" defer></script>
+    </head>
+    <body>
+        <header class="header">
+            <div class="container header-inner">
+                <a class="logo" href="index.html">
+                    <img src="media/images/logo-light.svg" alt="">
+                </a>
+                <nav class="navigation" id="navigation">
+                    <a href="catalog.html">Площадки</a>
+                    <a href="#how">Как это работает</a>
+                    <a href="#about">О проекте</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="login.html">Войти</a>
+                    <a href="registration.html">
+                        <button class="button" type="button">Регистрация</button>
+                    </a>
+                    <a href="my-bookings.html">Мои брони</a>
+                </div>
+                <button class="menu-button" type="button" aria-expanded="false">Меню</button>
+            </div>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="container">
+                    <h1>Откройте для себя звёздное небо</h1>
+                </div>
+            </section>
+            <section class="moon-section">
+                <div class="container moon-card">
+                    <img src="media/images/moon.jpg"
+                         alt="Луна на ночном небе"
+                         width="360"
+                         height="260">
+                    <div class="moon-info">
+                        <h2>Ближайшее новолуние</h2>
+                        <p id="moon-date">Загружаем дату...</p>
+                        <p>Освещённость: <strong id="moon-light">-</strong></p>
+                        <a href="catalog.html">Подобрать площадку</a>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="popular">
+                <div class="container">
+                    <h2>Популярные площадки</h2>
+                    <div class="site-grid" id="popular-sites">
+                        <p>Загружаем площадки...</p>
+                    </div>
+                </div>
+            </section>
+            <section class="how-section" id="how">
+                <div class="container">
+                    <h2>Как это работает</h2>
+                    <div class="steps">
+                        <div class="step">
+                            <span>01</span>
+                            <h3>Выберите место</h3>
+                            <p>Сравните площадки по цене и качеству неба.</p>
+                        </div>
+                        <div class="step">
+                            <span>02</span>
+                            <h3>Подберите даты</h3>
+                            <p>Посмотрите фазы Луны и свободные ночи.</p>
+                        </div>
+                        <div class="step">
+                            <span>03</span>
+                            <h3>Забронируйте</h3>
+                            <p>Выберите оборудование и оформите бронь.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="about">
+                <div class="container">
+                    <p>Вдали от города созвездия выглядят иначе.</p>
+                    <div class="sky-grid">
+                        <div class="sky-card">
+                            <img src="media/images/andromeda.jpg"
+                                 alt="Галактика Андромеды"
+                                 loading="lazy">
+                            <h3>Галактика Андромеды</h3>
+                        </div>
+                        <div class="sky-card">
+                            <img src="media/images/orion.jpg" alt="Туманность Ориона" loading="lazy">
+                            <h3>Туманность Ориона</h3>
+                        </div>
+                        <div class="sky-card">
+                            <img src="media/images/pleiades.jpg" alt="Плеяды" loading="lazy">
+                            <h3>Плеяды</h3>
+                        </div>
+                        <div class="sky-card">
+                            <img src="media/images/milky-way.jpg" alt="Млечный Путь" loading="lazy">
+                            <h3>Млечный Путь</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div class="footer-links">
+                    <a href="catalog.html">Площадки</a>
+                    <a href="my-bookings.html">Мои брони</a>
+                    <a href="login.html">Войти</a>
+                </div>
+                <p>2027 Звёздный приют</p>
+            </div>
+        </footer>
+    </body>
+</html>

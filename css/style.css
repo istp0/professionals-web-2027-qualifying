@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f4f2ed;
+    color: #202a35;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 1140px;
+    max-width: calc(100% - 32px);
+    margin: 0 auto;
+}
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+    background: #0b111c;
+    color: #f3f1ec;
+}
+
+.header-inner {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 46px;
+    object-fit: contain;
+}
+
+.navigation,
+.header-actions,
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.navigation a:hover,
+.header-actions a:hover,
+.footer-links a:hover {
+    color: #d7b77a;
+}
+
+.button {
+    padding: 9px 14px;
+    background: #d7b77a;
+    color: #17202a;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu-button {
+    display: none;
+    padding: 8px 12px;
+    background: #d7b77a;
+    color: #17202a;
+    border: 0;
+    border-radius: 3px;
+}
+
+.button:hover {
+    background: #e8cb91;
+}
+
+
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    color: #f3f1ec;
+    background: #0b1421 url("../media/images/hero-night.jpg") center/cover no-repeat;
+    padding-top: 78px;
+}
+
+.hero h1 {
+    max-width: 640px;
+    margin: 0 0 14px;
+    font-size: 46px;
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 480px;
+    margin: 0 0 20px;
+    color: #d5dbe2;
+}
+
+.hero a {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid #d7b77a;
+    color: #d7b77a;
+    font-size: 14px;
+}
+
+.moon-card {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    background: #fff;
+}
+
+.moon-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.moon-info {
+    padding: 24px 32px;
+}
+
+.moon-info h2,
+.section h2,
+.how-section h2 {
+    margin: 0 0 14px;
+    font-size: 28px;
+}
+
+.moon-info a {
+    color: #8b6a36;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.section {
+    padding: 68px 0;
+}
+
+.site-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.site-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 16px;
+}
+
+.site-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.site-card h3 {
+    margin: 0 0 6px;
+    font-size: 19px;
+}
+
+.site-region {
+    color: #666;
+    font-size: 13px;
+    margin: 0 0 12px;
+}
+
+.site-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.site-price {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.site-card-bottom a {
+    padding: 6px 10px;
+    border: 1px solid #8b6a36;
+    color: #8b6a36;
+    font-size: 12px;
+}
+
+.how-section {
+    padding: 68px 0;
+    background: #101a28;
+    color: #f3f1ec;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.step {
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.step span {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #d7b77a;
+    font-weight: bold;
+}
+
+.step h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.step p {
+    margin: 0;
+    color: #c5ced8;
+    font-size: 14px;
+}
+
+.sky-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.sky-card {
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+.sky-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+}
+
+.sky-card h3 {
+    margin: 0;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.footer {
+    padding: 24px 0;
+    background: #0b111c;
+    color: #aeb8c5;
+    font-size: 13px;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer p {
+    margin: 0;
+}
