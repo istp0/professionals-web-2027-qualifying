@@ -82,7 +82,15 @@
 ├── 404.html
 ├── 403.html
 ├── css/
+│   └── style.css
 ├── js/
+│   ├── auth.js
+│   ├── booking.js
+│   ├── catalog.js
+│   ├── common.js
+│   ├── home.js
+│   ├── my-bookings.js
+│   └── site.js
 ├── media/
 │   ├── images/
 │   └── fonts/
