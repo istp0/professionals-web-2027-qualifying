@@ -47,7 +47,9 @@ function header() {
     if (!el) return;
     const user = read('currentUser', null);
     if (user) {
-        el.innerHTML = `<a href="my-bookings.html">Мои брони</a><span>${user.name}</span><button class="button button-small" id="logout">Выйти</button>`;
+        el.innerHTML = `<a href="my-bookings.html">Мои брони</a>
+        <span>${user.name}</span>
+        <button class="button button-small" id="logout">Выйти</button>`;
         document.querySelector('#logout').onclick = () => {
             localStorage.removeItem('currentUser');
             location.href = 'index.html';
